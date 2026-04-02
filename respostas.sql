@@ -24,10 +24,10 @@ WHERE c.id_consulta IS NULL;
 
 -- 5
 SELECT 
-    m.especialidade_medica,
+    m.especialidade_medico,
     COUNT(*) AS total_consultas
 FROM Consulta c
 JOIN Medico m ON c.fk_crm_medico = m.crm_medico
-GROUP BY m.especialidade_medica
+GROUP BY m.especialidade_medico
 ORDER BY total_consultas DESC
 LIMIT 1;
